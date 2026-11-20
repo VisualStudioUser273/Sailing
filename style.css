@@ -1,16 +1,13 @@
-.bg-warning {
-  --bs-bg-opacity: 1;
-  background-color: rgba(rgb(170, 43, 11),red) !important;
+body {
+  background-color: #f8f9fa;
 }
 
-#SearchBar{
-  position:absolute;
-  top:40px;
-  left:200px;
-
+img {
+  border: 3px solid #ddd;
 }
-body{
-  font-family: "Eater", serif !important;
-  font-weight: 400;
-  font-style: normal;
+
+.properties{
+  width:100px;
+  height:100px;
+
 }
